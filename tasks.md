@@ -2,3 +2,4 @@
 #peding task
 [] read git documentation
 [] practice git commmit
+[] learn git diff
